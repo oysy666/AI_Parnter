@@ -1,0 +1,2 @@
+# AI_Parnter
+基于python中streamlit库与deepseek的AI智能伴侣助手
